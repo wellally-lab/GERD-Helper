@@ -1,0 +1,6 @@
+{
+  "name": "胃食管反流助手",
+  "description": "专为胃食管反流病（GERD）患者设计的高颜值浅色模式本地优先自管日志助手。支持纯中文、症状监控、绿黄红三色饮食雷区记录、服药时序监控及一键离线医患就诊报告打印分享。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
